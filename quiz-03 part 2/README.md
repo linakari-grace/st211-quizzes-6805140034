@@ -1,5 +1,5 @@
 
-# Quiz 02 Part 2 - Positive and Negative Testing
+# Quiz 03 Part 2 - Positive and Negative Testing
 
 ## About the Folder
 This folder contains exercises about positive and negative testing. Positive tests check valid inputs, while negative tests check invalid inputs.

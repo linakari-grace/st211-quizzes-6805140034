@@ -1,5 +1,5 @@
 
-# Quiz 02 - Fixtures and Test Dependencies
+# Quiz 03 - Fixtures and Test Dependencies
 
 ## About the Folder
 This folder contains exercises about using pytest fixtures and understanding the relationship between tests. It includes examples for bank and grades programs.
