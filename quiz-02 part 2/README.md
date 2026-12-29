@@ -1,66 +1,55 @@
-Testcase Lab: Positive and Negative Testing
 
-1. Project Overview
+# Quiz 02 Part 2 - Positive and Negative Testing
 
-This project demonstrates positive and negative testing in Python. It focuses on validating email addresses and ages to ensure that the program accepts valid inputs and rejects invalid ones.
+## About the Folder
+This folder contains exercises about positive and negative testing. Positive tests check valid inputs, while negative tests check invalid inputs.
 
-The project uses pytest to run automated test cases and verify whether the validation functions behave as expected.
+## Files
+- `validators.py` – Contains the validation functions.
+- `test_positive.py` – Tests valid inputs.
+- `test_negative.py` – Tests invalid inputs.
 
-2. Project Structure
-testcase-lab/
-├── validators.py
-├── test_positive.py
-├── test_negative.py
-└── README.md
+## Requirements
+- Python 3
+- pytest
 
-3. Files Description
+Install pytest if needed:
 
-3.1.validators.py
+```bash
+pip install pytest
+```
 
-Contains two validation functions:
-validate_email(email): Checks whether an email address follows the expected format. Returns True for accepted inputs and raises a ValueError for invalid formats.
-validate_age(age): Checks whether the age is an integer between 0 and 150. Raises a TypeError if the input is not an integer and a ValueError if the age is outside the allowed range.
+## How to Run
 
-3.2.test_positive.py
+Run all tests:
 
-Contains positive test cases to verify that valid inputs are accepted.
-The tests check:
-Valid email addresses.
-Email addresses containing subdomains.
-Valid ages.
-Boundary ages of 0 and 150.
-
-3.3.test_negative.py
-
-Contains negative test cases to verify that invalid inputs are rejected correctly.
-The tests check:
-Email addresses without an @ symbol.
-Email addresses without a valid domain.
-Negative ages.
-Ages provided as strings.
-
-The tests use pytest.raises() to verify that the expected exceptions are raised.
-
-4. Requirements
-
-Python 3
-pytest
-
-Install pytest if it is not already installed:
-python -m pip install pytest
-
-5. How to Run the Tests
-
-Step 1: Navigate to the project folder
-e.g. cd quiz-03
-Step 2: Run test files
-pytest test_positive.py -v
-pytest test_negative.py -v
-Step 4: Run all tests
+```bash
 pytest -v
-This automatically discovers and runs the test files whose names begin with test_.
+```
 
-6. Expected Result
+Run positive tests:
 
-If all test cases pass, pytest displays a summary similar to: 5 passed
-The actual number of passed tests depends on how many test cases are currently defined in the project.
+```bash
+pytest test_positive.py -v
+```
+
+Run negative tests:
+
+```bash
+pytest test_negative.py -v
+```
+
+## Expected Results
+Positive tests should pass for valid inputs. Negative tests should check that invalid inputs are handled correctly.
+
+## Sample Output
+
+```text
+================ test session starts ================
+collected 6 items
+
+test_positive.py ...                            [ 50%]
+test_negative.py ...                            [100%]
+
+================= 6 passed in 0.02s ==================
+```
