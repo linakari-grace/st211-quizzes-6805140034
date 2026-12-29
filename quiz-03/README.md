@@ -1,18 +1,24 @@
 
-# Quiz 03 - Pytest Features and Markers
+# Quiz 02 - Fixtures and Test Dependencies
 
 ## About the Folder
-This folder contains exercises about different pytest features, including collections, floating-point comparisons, markers, skipped tests, and expected failures.
+This folder contains exercises about using pytest fixtures and understanding the relationship between tests. It includes examples for bank and grades programs.
 
 ## Files
-- `shopping.py` – Contains the shopping program.
-- `test_collections.py` – Tests using collections.
-- `test_floats.py` – Tests floating-point values.
-- `test_markers.py` – Demonstrates pytest markers.
-- `test_shopping.py` – Tests the shopping program.
-- `test_skips.py` – Demonstrates skipped tests.
-- `test_xfail.py` – Demonstrates expected failures.
-- `pytest.ini` – Contains pytest configuration.
+
+### bank
+- `bank.py` – Bank program.
+- `test_bank.py` – Tests for the bank program.
+- `test_dependent.py` – Demonstrates dependent tests.
+- `test_independent.py` – Demonstrates independent tests.
+- `test_named.py` – Contains named tests.
+- `test_bad_example.py` – Shows an example of a problematic test.
+- `README.md` – Information about the bank exercise.
+
+### grades
+- `grades.py` – Grades program.
+- `test_grades.py` – Tests for the grades program.
+- `README.md` – Information about the grades exercise.
 
 ## Requirements
 - Python 3
@@ -26,33 +32,32 @@ pip install pytest
 
 ## How to Run
 
-Run all tests:
+Run the bank tests:
 
 ```bash
+cd bank
 pytest -v
 ```
 
-Run shopping tests only:
+Run the grades tests:
 
 ```bash
-pytest test_shopping.py -v
+cd ../grades
+pytest -v
 ```
 
 ## Expected Results
-The tests should demonstrate different pytest features. Skipped tests should show as `SKIPPED`, and expected failures should show as `XFAIL` when their conditions are met.
+The tests should check whether the bank and grades programs work correctly. The exercises also show how fixtures can be reused and how tests can depend on or work independently of each other.
 
 ## Sample Output
 
+Example bank test output:
+
 ```text
 ================ test session starts ================
-collected 8 items
+collected 4 items
 
-test_collections.py .                           [ 12%]
-test_floats.py .                                [ 25%]
-test_markers.py ...                             [ 62%]
-test_shopping.py .                              [ 75%]
-test_skips.py s                                 [ 87%]
-test_xfail.py x                                 [100%]
+test_bank.py ....                              [100%]
 
-================ 6 passed, 1 skipped, 1 xfailed ================
+================= 4 passed in 0.03s ==================
 ```
