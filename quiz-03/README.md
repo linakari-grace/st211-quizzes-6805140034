@@ -1,27 +1,58 @@
-Quiz 04
 
-This quiz contains examples and tests demonstrating several Pytest features, including assertions for different data types, test organization, markers, skipped tests, and expected failures.
+# Quiz 03 - Pytest Features and Markers
 
-Files
-test_collections.py — Collection assertions
-test_floats.py — Floating-point assertions
-shopping.py — Shopping module
-test_shopping.py — Shopping module tests
-pytest.ini — Pytest marker configuration
-test_markers.py — Pytest markers
-test_skips.py — Skipped tests
-test_xfail.py — Expected failures
+## About the Folder
+This folder contains exercises about different pytest features, including collections, floating-point comparisons, markers, skipped tests, and expected failures.
 
-Run Tests
+## Files
+- `shopping.py` – Contains the shopping program.
+- `test_collections.py` – Tests using collections.
+- `test_floats.py` – Tests floating-point values.
+- `test_markers.py` – Demonstrates pytest markers.
+- `test_shopping.py` – Tests the shopping program.
+- `test_skips.py` – Demonstrates skipped tests.
+- `test_xfail.py` – Demonstrates expected failures.
+- `pytest.ini` – Contains pytest configuration.
 
-From the quiz-04 folder:
+## Requirements
+- Python 3
+- pytest
 
-python -m pytest
+Install pytest if needed:
 
-Run a specific test file: python -m pytest test_shopping.py
+```bash
+pip install pytest
+```
 
-Run with detailed output: python -m pytest -v
+## How to Run
 
-Run tests by marker: python -m pytest -m <marker_name>
+Run all tests:
 
-Pytest will display the results, including passed, skipped, and expected-failure tests.
+```bash
+pytest -v
+```
+
+Run shopping tests only:
+
+```bash
+pytest test_shopping.py -v
+```
+
+## Expected Results
+The tests should demonstrate different pytest features. Skipped tests should show as `SKIPPED`, and expected failures should show as `XFAIL` when their conditions are met.
+
+## Sample Output
+
+```text
+================ test session starts ================
+collected 8 items
+
+test_collections.py .                           [ 12%]
+test_floats.py .                                [ 25%]
+test_markers.py ...                             [ 62%]
+test_shopping.py .                              [ 75%]
+test_skips.py s                                 [ 87%]
+test_xfail.py x                                 [100%]
+
+================ 6 passed, 1 skipped, 1 xfailed ================
+```
