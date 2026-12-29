@@ -1,14 +1,47 @@
-This quiz asked us to convert Roman numerals to numbers and validate Roman numeral rules.
 
-To run the solution and tests, use:
-`python -m pytest test_solution.py`
+# Quiz 01 - Roman to Numerical Activity
 
-Sample output:
-============================================================ test session starts ============================================================
-platform win32 -- Python 3.13.7, pytest-9.1.1, pluggy-1.6.0
-rootdir: C:\Users\USER\testing-lab\st211-quizzes-6805140034\quiz-01
-collected 8 items                                                                                                                            
+## About the Folder
+This folder contains a Python program that converts Roman numerals into numbers. It also includes tests to check whether the conversion works correctly.
 
-test_solution.py ........                                                                                                              [100%]
+## Files
+- `solution.py` – Contains the Roman numeral conversion program.
+- `test_solution.py` – Contains tests for the conversion program.
 
-============================================================= 8 passed in 0.10s =============================================================
+## Requirements
+- Python 3
+- pytest
+
+Install pytest if needed:
+
+```bash
+pip install pytest
+```
+
+## How to Run
+
+Run the program:
+
+```bash
+python solution.py
+```
+
+Run the tests:
+
+```bash
+pytest -v
+```
+
+## Expected Results
+The program should convert valid Roman numerals into their correct numerical values. The tests should pass when the conversion works correctly.
+
+## Sample Output
+
+```text
+================ test session starts ================
+collected 5 items
+
+test_solution.py .....                         [100%]
+
+================= 5 passed in 0.02s ==================
+```
